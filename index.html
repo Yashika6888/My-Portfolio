@@ -119,12 +119,12 @@
     .room { position: relative; flex: 0 0 100vw; width: 100vw; height: 100vh; overflow: hidden; isolation: isolate; }
     .room::before { content: ""; position: absolute; inset: 0; z-index: -4; background-position: center; background-size: cover; transform: scale(1.035) translate3d(calc(var(--mx) * -5px), calc(var(--my) * -4px), 0); transition: transform .2s linear; }
     .room::after { content: ""; position: absolute; inset: 0; z-index: -3; background: linear-gradient(90deg, rgba(34,20,45,.78), rgba(58,37,72,.25) 48%, rgba(30,18,40,.66)), linear-gradient(0deg, rgba(26,14,35,.64), transparent 46%, rgba(27,15,38,.38)); }
-    .room-home::before { background-image: url("assets/bg-home.png"); }
-    .room-about::before { background-image: url("assets/bg-about.png"); }
-    .room-skills::before { background-image: url("assets/bg-skills.png"); }
-    .room-projects::before { background-image: url("assets/bg-projects.png"); }
-    .room-focus::before { background-image: url("assets/bg-focus.png"); }
-    .room-contact::before { background-image: url("assets/bg-contact.png"); }
+    .room-home::before { background-image: url("bg-home.png"); }
+    .room-about::before { background-image: url("bg-about.png"); }
+    .room-skills::before { background-image: url("bg-skills.png"); }
+    .room-projects::before { background-image: url("bg-projects.png"); }
+    .room-focus::before { background-image: url("bg-focus.png"); }
+    .room-contact::before { background-image: url("bg-contact.png"); }
     .room-skills::after { background: linear-gradient(100deg, rgba(35,20,49,.88), rgba(82,51,100,.42), rgba(24,14,34,.82)), radial-gradient(circle at 50% 44%, rgba(217,146,177,.2), transparent 40%); }
     .room-projects::after { background: linear-gradient(100deg, rgba(30,17,42,.9), rgba(69,45,91,.35), rgba(22,13,32,.88)); }
     .room-focus::after { background: radial-gradient(circle at 50% 50%, rgba(185,216,239,.13), transparent 25%), linear-gradient(100deg, rgba(18,13,34,.93), rgba(55,40,85,.62), rgba(17,12,31,.93)); }
